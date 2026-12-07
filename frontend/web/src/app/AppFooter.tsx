@@ -22,7 +22,7 @@ export default function AppFooter({ home }: Readonly<{ home: boolean }>) {
           <h2>Detrás de TD Autos</h2>
           <p>Un proyecto de</p>
           <ul>
-            <li>Juan Saraco</li>
+            <li>Juan Saracco</li>
             <li>Mariano Giardina</li>
           </ul>
         </div>
